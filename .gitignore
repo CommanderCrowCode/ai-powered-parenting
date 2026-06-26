@@ -1,0 +1,17 @@
+# Downloaded assets
+seesaw-photos/
+seesaw-photos-flat/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.mov
+
+# Auth / session files
+*.cookie
+*.har
+*.token
+.env
+
+# OS
+.DS_Store
